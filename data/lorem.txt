@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog.
+Huffman coding assigns shorter codes to frequent characters.
+This achieves real compression on natural language text.
